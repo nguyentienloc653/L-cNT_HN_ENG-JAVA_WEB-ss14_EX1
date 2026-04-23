@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ex14_ex1.Ex14Ex1ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-23T14:22:35.349Z" hostname="DESKTOP-750M4LN" time="5.947">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.ex14_ex1.Ex14Ex1ApplicationTests" time="0.404"/>
+  <system-out><![CDATA[21:22:35.561 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.ex14_ex1.Ex14Ex1ApplicationTests]: Ex14Ex1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:22:35.670 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.ex14_ex1.Ex14Ex1Application for test class com.example.ex14_ex1.Ex14Ex1ApplicationTests
+21:22:35.792 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.ex14_ex1.Ex14Ex1ApplicationTests]: Ex14Ex1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:22:35.794 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.ex14_ex1.Ex14Ex1Application for test class com.example.ex14_ex1.Ex14Ex1ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-04-23T21:22:36.193+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] c.e.ex14_ex1.Ex14Ex1ApplicationTests     : Starting Ex14Ex1ApplicationTests using Java 17.0.12 with PID 14940 (started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\JAVA WEB\ss14\EX14_EX1)
+2026-04-23T21:22:36.195+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] c.e.ex14_ex1.Ex14Ex1ApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-04-23T21:22:36.968+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-04-23T21:22:37.003+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 JDBC repository interfaces.
+2026-04-23T21:22:37.505+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-04-23T21:22:38.069+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-23T21:22:38.466+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@66682e8f
+2026-04-23T21:22:38.470+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-23T21:22:38.540+07:00  WARN 14940 --- [EX14_EX1] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-23T21:22:38.563+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ex14_ex1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ex14_ex1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-23T21:22:39.853+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-23T21:22:40.874+07:00  INFO 14940 --- [EX14_EX1] [    Test worker] c.e.ex14_ex1.Ex14Ex1ApplicationTests     : Started Ex14Ex1ApplicationTests in 5.008 seconds (process running for 6.552)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
